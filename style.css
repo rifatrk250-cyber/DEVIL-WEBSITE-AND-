@@ -1,0 +1,304 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+  --bg:#080808;
+  --card:#121212;
+  --red:#ff2525;
+  --text:#ffffff;
+  --muted:#999;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  min-height:100vh;
+}
+
+.header{
+  height:75px;
+  padding:0 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid #252525;
+  background:#0c0c0c;
+}
+
+.logo{
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:1px;
+}
+
+.logo span{
+  color:var(--red);
+}
+
+.header-tag{
+  font-size:11px;
+  letter-spacing:2px;
+  color:var(--red);
+  border:1px solid #662020;
+  padding:9px 13px;
+  border-radius:20px;
+}
+
+.hero{
+  text-align:center;
+  padding:90px 15px 65px;
+  background:
+  radial-gradient(ellipse at top,#421010 0%,#170909 35%,#080808 75%);
+}
+
+.hero-label{
+  color:#ff5555;
+  font-size:12px;
+  letter-spacing:3px;
+  margin-bottom:22px;
+}
+
+.hero h1{
+  font-size:clamp(35px,7vw,68px);
+  font-weight:900;
+  letter-spacing:2px;
+}
+
+.hero h1 span{
+  color:var(--red);
+}
+
+.hero p{
+  color:#aaa;
+  margin-top:15px;
+  font-size:15px;
+}
+
+.search-box{
+  max-width:580px;
+  height:58px;
+  margin:35px auto 0;
+  background:#151515;
+  border:1px solid #444;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  padding:0 17px;
+  gap:12px;
+}
+
+.search-box:focus-within{
+  border-color:var(--red);
+  box-shadow:0 0 18px #ff252522;
+}
+
+.search-box span{
+  font-size:28px;
+  color:var(--red);
+}
+
+.search-box input{
+  background:transparent;
+  border:none;
+  outline:none;
+  color:white;
+  width:100%;
+  font-size:15px;
+}
+
+.search-box button{
+  border:0;
+  background:transparent;
+  color:#aaa;
+  cursor:pointer;
+  font-size:17px;
+}
+
+.container{
+  max-width:1200px;
+  padding:20px;
+  margin:auto;
+}
+
+.section-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:20px 0;
+}
+
+.section-head h2{
+  font-size:23px;
+}
+
+.section-head span{
+  font-size:11px;
+  color:var(--red);
+  letter-spacing:1px;
+}
+
+.categories{
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+  padding:5px 0 20px;
+  scrollbar-width:none;
+}
+
+.categories button{
+  background:#151515;
+  border:1px solid #333;
+  color:#bbb;
+  padding:11px 19px;
+  border-radius:30px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:.2s;
+}
+
+.categories button:hover,
+.categories button.active{
+  background:var(--red);
+  border-color:var(--red);
+  color:white;
+}
+
+.website-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:17px;
+  padding:10px 0 50px;
+}
+
+.site-card{
+  background:linear-gradient(145deg,#181818,#0e0e0e);
+  border:1px solid #292929;
+  border-radius:15px;
+  padding:20px;
+  transition:.25s;
+  position:relative;
+  overflow:hidden;
+}
+
+.site-card:hover{
+  transform:translateY(-5px);
+  border-color:var(--red);
+  box-shadow:0 8px 25px #ff25251a;
+}
+
+.site-icon{
+  width:52px;
+  height:52px;
+  background:#242424;
+  border-radius:13px;
+  display:grid;
+  place-items:center;
+  font-size:27px;
+  margin-bottom:17px;
+}
+
+.site-card h3{
+  font-size:17px;
+  margin-bottom:7px;
+}
+
+.site-card p{
+  font-size:12px;
+  color:var(--muted);
+  min-height:30px;
+}
+
+.site-category{
+  display:inline-block;
+  font-size:10px;
+  color:#ff6262;
+  margin-top:12px;
+  background:#3a1515;
+  padding:5px 9px;
+  border-radius:20px;
+}
+
+.visit-btn{
+  display:block;
+  text-decoration:none;
+  text-align:center;
+  background:#252525;
+  border:1px solid #414141;
+  color:white;
+  padding:11px;
+  margin-top:17px;
+  border-radius:8px;
+  font-size:13px;
+  font-weight:bold;
+  transition:.2s;
+}
+
+.visit-btn:hover{
+  background:var(--red);
+  border-color:var(--red);
+}
+
+.empty{
+  text-align:center;
+  padding:50px;
+  color:#aaa;
+}
+
+footer{
+  text-align:center;
+  border-top:1px solid #292929;
+  padding:40px 15px;
+  color:#aaa;
+}
+
+footer p{
+  margin:12px 0;
+  font-size:13px;
+}
+
+footer small{
+  font-size:11px;
+}
+
+@media(max-width:900px){
+  .website-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .header{
+    padding:0 18px;
+  }
+
+  .header-tag{
+    font-size:9px;
+  }
+
+  .hero{
+    padding:65px 15px 45px;
+  }
+
+  .website-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:11px;
+  }
+
+  .site-card{
+    padding:14px;
+  }
+
+  .site-card h3{
+    font-size:15px;
+  }
+
+  .site-icon{
+    width:45px;
+    height:45px;
+    font-size:23px;
+  }
+}
