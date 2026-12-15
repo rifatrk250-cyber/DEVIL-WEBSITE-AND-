@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>DEVIL WEB | Global Directory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">DEVIL<span>WEB</span></div>
+  <div class="header-tag">GLOBAL DIRECTORY</div>
+</header>
+
+<section class="hero">
+  <div class="hero-label">✦ PREMIUM WEB EXPERIENCE</div>
+  <h1>EXPLORE THE <span>WORLD</span></h1>
+  <p>Discover the world's most popular websites in one place.</p>
+
+  <div class="search-box">
+    <span>⌕</span>
+    <input id="searchInput"
+      type="search"
+      placeholder="Search websites..."
+      autocomplete="off">
+    <button id="clearBtn">✕</button>
+  </div>
+</section>
+
+<main class="container">
+  <div class="section-head">
+    <h2>Explore Websites</h2>
+    <span id="totalCount">25+ WEBSITES</span>
+  </div>
+
+  <nav class="categories" id="categories">
+    <button class="active" data-category="All">All</button>
+    <button data-category="Search">Search</button>
+    <button data-category="Social">Social</button>
+    <button data-category="AI">AI Tools</button>
+    <button data-category="Video">Video</button>
+    <button data-category="Shopping">Shopping</button>
+    <button data-category="Education">Education</button>
+    <button data-category="Tools">Tools</button>
+  </nav>
+
+  <div class="website-grid" id="websiteGrid"></div>
+
+  <div id="emptyState" class="empty" hidden>
+    No websites found!
+  </div>
+</main>
+
+<footer>
+  <div class="logo">DEVIL<span>WEB</span></div>
+  <p>Explore. Discover. Connect.</p>
+  <small>© 2026 DEVIL WEB. All Rights Reserved.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
